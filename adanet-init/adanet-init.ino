@@ -1,5 +1,7 @@
-#define USE_MAX17048
-#define USE_TRICOLOR_MFGNR
+// This unit is an early build (LC709203F fuel gauge, ThinkInk_213_Tricolor_RW panel): keep these off,
+// in sync with adanet-co2-monitor.ino.
+// #define USE_MAX17048
+// #define USE_TRICOLOR_MFGNR
 
 #include <stdarg.h>
 #include <stdio.h>

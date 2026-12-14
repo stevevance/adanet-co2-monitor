@@ -1,1 +1,6 @@
 .vscode
+secrets.h
+backup/
+firmware/
+build/
+data/
